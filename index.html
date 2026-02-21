@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Alerts</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chap 1 -->
+    <!-- Task 6 & 7 -->
+    <!-- Script in HEAD -->
+    <script>
+        alert("Script in Head section");
+    </script>
+</head>
+
+<body>
+
+    <!-- Script before page HTML -->
+    <script>
+        alert("Script before page HTML");
+    </script>
+
+    <header>
+        <h1>My Web Page</h1>
+    </header>
+
+    <section>
+        <h1>Welcome Section</h1>
+
+        <!-- Script inside page HTML -->
+        <script>
+            alert("Script inside page HTML");
+        </script>
+
+        <p>This is my website content. I am practicing JavaScript alerts placement.</p>
+        <img src="js.png" alt="">
+    </section>
+
+    <footer>
+        <p>© 2026 My Website | All Rights Reserved</p>
+    </footer><br><br>
+
+    <!-- Script after page HTML (Best Practice) -->
+    <script>
+        alert("Script after page HTML");
+    </script>
+
+    <!-- External JS File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
